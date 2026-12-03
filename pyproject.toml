@@ -1,0 +1,6 @@
+[project]
+name = "openfoam-log-plot"
+version = "0.1.0"
+description = "Parse and plot OpenFOAM solver residuals"
+requires-python = ">=3.11"
+dependencies = ["matplotlib>=3.8,<4"]
